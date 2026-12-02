@@ -1,0 +1,71 @@
+# Patterns are matched from the build-context root; use **/ to match at any depth.
+
+# Build outputs
+**/bin/
+**/obj/
+**/[Ll]og/
+**/[Ll]ogs/
+**/*.nupkg
+
+# IDE and editor files
+**/.vs/
+**/.idea/
+**/.vscode/
+.junie/
+**/*.user
+**/*.userosscache
+**/*.suo
+**/*.userprefs
+**/*.swp
+**/*.swo
+**/*.pfx
+**/*.publishsettings
+**/*.pubxml
+**/*.snk
+**/*.bak
+**/*.cache
+**/*.tmp
+
+# Scratch, test and diagnostic files
+/EFTest/
+/test_outbox.cs
+**/*.orig
+**/*.log
+
+# Local runtime data, environment files and secrets
+**/.aspire/
+**/*.local.json
+**/secrets.json
+**/.env
+**/.env.*
+!**/.env.example
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Operating-system and package-manager files
+**/.DS_Store
+**/.AppleDouble
+**/.LSOverride
+**/._*
+**/Thumbs.db
+**/ehthumbs.db
+**/Desktop.ini
+**/node_modules/
+
+# Repository metadata and files not needed by either image
+.git/
+**/.gitignore
+/docs/
+/tests/
+/scripts/
+/*.md
+/*.txt
+/*.sql
+/*.cs
+/package.json
+/package-lock.json
+/k8s-*.yaml
+/deploy.sh
+/undeploy.sh
+Dockerfile*
